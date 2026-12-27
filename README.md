@@ -1,5 +1,9 @@
 # Session Gate
 
+**Demo (real run in Chrome, 23 s):** create an account, get rejected on a wrong password, sign in, and watch the name and email come back from the protected `/api/me` route before signing out.
+
+https://github.com/user-attachments/assets/8a8809a8-c542-407d-abda-6a1223a7f9a7
+
 A small, local-first login and registration app with a real SQL backend.
 Dark green responsive UI, FastAPI, SQLite and Argon2id. Free to run locally.
 No third-party scripts, analytics, cloud database or paid service.
@@ -8,6 +12,10 @@ No third-party scripts, analytics, cloud database or paid service.
 Use fake lab accounts and a unique test passphrase. It does not send email, verify
 address ownership, reset forgotten passwords or support MFA. GitHub hosts the source,
 not a live Python backend. Do not enter your real email-service password.
+
+**Status:** complete for its stated scope: a local learning project, not a hosted service.
+**Stack:** FastAPI + Pydantic + Starlette middleware, SQLite through the standard `sqlite3` module, Argon2id (`argon2-cffi`), plain HTML/CSS/JS with no framework build.
+**Tests:** 34 pytest tests, plus a `node --check` pass on the frontend. CI is green on Ubuntu and Windows, Python 3.11 and 3.12.
 
 ## Run on Windows
 
